@@ -1,0 +1,117 @@
+# Vystorm Screens Bridge
+# Shows the chest menus of other plugins as Vystorm shader menus. The other plugin keeps its real chest open on the
+# server and gets every click as before, so it works exactly as without this plugin.
+# Players need Vystorm Core's resource pack (Minecraft 26.2 or newer); everyone else keeps the normal chest.
+# A menu where players put items in or take items out opens as the normal chest.
+# Vystorm Core's screens.inventories-exclude and screens.off also apply.
+
+# One switch per supported plugin. exclude-titles: menus whose title contains one of these words stay chests.
+plugins:
+  DeluxeMenus:
+    enabled: true
+    exclude-titles: []
+  Quests:
+    enabled: true
+    exclude-titles: []
+  CrazyAuctions:
+    enabled: true
+    exclude-titles: []
+  BentoBox:
+    enabled: true
+    exclude-titles: []
+  CrazyCrates:
+    enabled: true
+    exclude-titles: []
+
+# Menus of all other plugins (not in the list above).
+other-plugins:
+  enabled: true
+  exclude-titles: []
+
+# Menus for plugins that only have commands. Every button sends that plugin's own command as the player, so the
+# player needs the plugin's own permission for it; buttons a player may not use are not shown. A menu only shows
+# while its plugin is installed. Open them from the main menu (/vmenu) or with their command:
+# /essmenu (EssentialsX), /wgmenu (WorldGuard), /wemenu (WorldEdit), /comenu (CoreProtect), /mvmenu (Multiverse-Core),
+# /lpmenu (LuckPerms), /chunkymenu (Chunky), /gpmenu (GriefPrevention), /mcmmomenu (mcMMO), /disguisemenu (Lib's Disguises),
+# /plotmenu (PlotSquared), /npcmenu (Citizens), /heroesmenu (Heroes), /cmimenu (CMI), /irismenu (Iris), /townymenu (Towny).
+# Windows a plugin already has (CMI homes, warps and kits, the Heroes class menu ...) are not rebuilt: the menu has a
+# button that opens the plugin's own window, which then shows as a shader menu through the bridge above.
+command-menus:
+  Essentials:
+    enabled: true
+  WorldGuard:
+    enabled: true
+  CoreProtect:
+    enabled: true
+  Multiverse-Core:
+    enabled: true
+  LuckPerms:
+    enabled: true
+  WorldEdit:
+    enabled: true
+  Chunky:
+    enabled: true
+  GriefPrevention:
+    enabled: true
+  mcMMO:
+    enabled: true
+  LibsDisguises:
+    enabled: true
+  PlotSquared:
+    enabled: true
+  Citizens:
+    enabled: true
+  Heroes:
+    enabled: true
+  CMI:
+    enabled: true
+  Iris:
+    enabled: true
+  Towny:
+    enabled: true
+  # Buttons "Open <plugin>'s own window" (CMI kits/warps/homes/options, PlotSquared jukebox, Heroes menus, Citizens NPC
+  # window, Towny plot permissions and switch lists). Each runs the plugin's own command as the player and shows only with that command's permission.
+  own-windows: true
+  # Send commands with the plugin's prefix (essentials:home instead of home), so another plugin with the same
+  # command name cannot catch them. Switch off only if your server renames these commands.
+  namespaced-commands: true
+  # Write one console line per command a menu sends.
+  log-commands: false
+
+# Plugins whose menus always stay chests (vaults, backpacks, trading editors).
+always-chest:
+  - PlayerVaults
+  - PlayerVaultsX
+  - Shopkeepers
+  - AxVaults
+  - Backpacks
+  - MinePacks
+  - InvSeePlusPlus
+  - OpenInv
+
+# Windows where players put in items from their own inventory always open as the normal chest with the inventory
+# (a screen has no player inventory): windows whose title contains one of input-window-titles (any plugin), and
+# windows of other plugins that are empty or hold only plain items, with free slots in the middle and no glass panes.
+chest-for-input-windows: true
+input-window-titles:
+  - disposal
+  - dispose
+  - trash
+  - garbage
+  - ender chest
+  - enderchest
+  - invsee
+  - kit editor
+  - kiteditor
+  - edit kit
+  - kit edit
+  - create kit
+  - backpack
+  - sell item
+
+# When a menu lets an item through (it is a storage), remember it and open it as a chest from then on.
+# The list is in learned.yml; /screensbridge forget clears it.
+learn-storage-menus: true
+
+# Write one console line per opened menu: plugin, holder, title, screen or chest and why.
+log-decisions: false

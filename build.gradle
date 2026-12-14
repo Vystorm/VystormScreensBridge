@@ -1,0 +1,55 @@
+plugins { id 'java' }
+group = 'at.esoren'
+version = '1.0.0'
+repositories {
+    mavenCentral()
+    maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+    // Public API artifacts of the plugins that get command menus (compile time only, never shipped)
+    maven { url = 'https://repo.essentialsx.net/releases/'; content { includeGroup 'net.essentialsx' } }
+    maven { url = 'https://maven.enginehub.org/repo/'; content { includeGroupByRegex 'com\\.sk89q.*'; includeGroupByRegex 'org\\.enginehub.*' } }
+    maven { url = 'https://maven.citizensnpcs.co/repo'; content { includeGroup 'net.citizensnpcs' } }
+}
+configurations {
+    pluginApis { transitive = false }
+    compileOnly.extendsFrom pluginApis
+    testImplementation.extendsFrom pluginApis
+}
+java { toolchain.languageVersion = JavaLanguageVersion.of(25) }
+def coreJar = files(providers.gradleProperty('vystormCoreJar').getOrElse('libs/Vystorm_Core.jar'))
+dependencies {
+    pluginApis 'net.essentialsx:EssentialsX:2.21.2'
+    pluginApis 'net.luckperms:api:5.5'
+    pluginApis 'com.sk89q.worldguard:worldguard-core:7.0.12@jar'
+    pluginApis 'com.sk89q.worldguard:worldguard-bukkit:7.0.12@jar'
+    pluginApis 'com.sk89q.worldedit:worldedit-core:7.3.6@jar'
+    pluginApis 'com.sk89q.worldedit:worldedit-bukkit:7.3.6@jar'
+    pluginApis 'net.citizensnpcs:citizensapi:2.0.45-SNAPSHOT'
+    compileOnly coreJar
+    testImplementation coreJar
+    compileOnly 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
+    testImplementation 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
+    testImplementation 'org.junit.jupiter:junit-jupiter:6.0.1'
+    testImplementation 'org.mockito:mockito-core:5.20.0'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:6.0.1'
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release = 21 }
+def compatLibraries = file(providers.gradleProperty('paper1206Libraries').getOrElse((System.getProperty('user.home') + '/source/tools/smoke-1206/libraries')))
+tasks.register('compat1206', JavaCompile) {
+    group = 'verification'
+    description = 'Compiles main sources against Paper 1.20.6 with Java 21 bytecode.'
+    source = sourceSets.main.java
+    classpath = coreJar + configurations.pluginApis + fileTree(compatLibraries) { include '**/*.jar' }
+    destinationDirectory = layout.buildDirectory.dir('classes/java/compat1206')
+    javaCompiler = javaToolchains.compilerFor { languageVersion = JavaLanguageVersion.of(25) }
+}
+tasks.register('apiKinds1206', Exec) {
+    group = 'verification'
+    description = 'Fails when the jar contains calls that end in an IncompatibleClassChangeError on Paper 1.20.6.'
+    dependsOn tasks.named('jar')
+    commandLine javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(25) }.get().executablePath.asFile.path,
+            file('gradle/ApiKindCheck.java').path, tasks.named('jar', Jar).get().archiveFile.get().asFile.path, compatLibraries.path
+}
+check { dependsOn tasks.named('compat1206'), tasks.named('apiKinds1206') }
+test { useJUnitPlatform() }
+processResources { inputs.property('version', project.version); filesMatching('plugin.yml') { expand(version: project.version) } }
+jar { archiveFileName = "VystormScreensBridge-${project.version}.jar"; from('LICENSE') }

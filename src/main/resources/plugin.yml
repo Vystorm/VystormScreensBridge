@@ -1,0 +1,66 @@
+name: VystormScreensBridge
+version: '${version}'
+main: at.esoren.vystormbridge.BridgePlugin
+api-version: '1.20.6'
+author: Esoren
+depend: [vystorm_core]
+softdepend: [DeluxeMenus, Quests, CrazyAuctions, BentoBox, CrazyCrates, Essentials, WorldGuard, CoreProtect, Multiverse-Core, LuckPerms, WorldEdit, Chunky, GriefPrevention, mcMMO, LibsDisguises, PlotSquared, Citizens, Heroes, CMI, Iris, Towny]
+website: https://vystorm.net
+description: "Shows the chest menus of other plugins as Vystorm screen menus and gives command-only plugins (EssentialsX, WorldGuard, LuckPerms, Towny and more) a menu. Needs Vystorm Core 0.87.0."
+commands:
+  screensbridge:
+    description: Status, reload and learned storage menus of Vystorm Screens Bridge.
+    aliases: [vbridge]
+    permission: vystormbridge.admin
+  essmenu:
+    description: Opens the EssentialsX menu (add "admin" for the admin page).
+    usage: /<command> [admin]
+  wgmenu:
+    description: Opens the WorldGuard menu (add "admin" for the admin page).
+    usage: /<command> [admin]
+  comenu:
+    description: Opens the CoreProtect menu.
+    usage: /<command>
+  mvmenu:
+    description: Opens the Multiverse menu (add "admin" for the admin page).
+    usage: /<command> [admin]
+  lpmenu:
+    description: Opens the LuckPerms menu.
+    usage: /<command>
+  wemenu:
+    description: Opens the WorldEdit menu (add "admin" for the admin page).
+    usage: /<command> [admin]
+  chunkymenu:
+    description: Opens the Chunky menu.
+    usage: /<command>
+  gpmenu:
+    description: Opens the GriefPrevention menu (add "admin" for the admin page).
+    usage: /<command> [admin]
+  mcmmomenu:
+    description: Opens the mcMMO menu (add "admin" for the admin page).
+    usage: /<command> [admin]
+  disguisemenu:
+    description: Opens the Lib's Disguises menu (add "admin" for the admin page).
+    usage: /<command> [admin]
+  plotmenu:
+    description: Opens the PlotSquared menu (add "admin" for the admin page).
+    usage: /<command> [admin]
+  npcmenu:
+    description: Opens the Citizens NPC menu.
+    usage: /<command>
+  heroesmenu:
+    description: Opens the Heroes menu (add "admin" for the admin page).
+    usage: /<command> [admin]
+  cmimenu:
+    description: Opens the CMI menu (add "admin" for the admin page).
+    usage: /<command> [admin]
+  irismenu:
+    description: Opens the Iris menu.
+    usage: /<command>
+  townymenu:
+    description: Opens the Towny menu (add "admin" for the admin page).
+    usage: /<command> [admin]
+permissions:
+  vystormbridge.admin:
+    description: Use /screensbridge (status, reload, forget).
+    default: op
