@@ -1,0 +1,12 @@
+cmd:
+  crazycrates:
+    title: "Crates"
+    desc: "Crates and keys"
+    switch: "Menu for CrazyCrates"
+    crates: "All crates"
+    keys: "My keys"
+    give: "Give keys"
+    open: "Open a crate"
+    set: "Place crate at looked-at block"
+    list: "Crate list"
+    reload: "Reload"

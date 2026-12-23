@@ -1,0 +1,12 @@
+cmd:
+  crazyauctions:
+    title: "Casa d'aste"
+    desc: "Vendere, offrire, le tue aste"
+    switch: "Menu per CrazyAuctions"
+    market: "Mercato"
+    sell: "Vendere l'oggetto in mano"
+    bid: "Mettere all'asta"
+    expired: "Oggetti scaduti"
+    listed: "Le mie offerte"
+    view: "Offerte di un giocatore"
+    reload: "Ricaricare"

@@ -1,0 +1,12 @@
+cmd:
+  crazyauctions:
+    title: "Casa de leilões"
+    desc: "Vender, dar lances, seus leilões"
+    switch: "Menu para CrazyAuctions"
+    market: "Mercado"
+    sell: "Vender item na mão"
+    bid: "Leiloar item na mão"
+    expired: "Itens expirados"
+    listed: "Meus anúncios"
+    view: "Anúncios de um jogador"
+    reload: "Recarregar"

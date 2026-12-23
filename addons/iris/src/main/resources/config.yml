@@ -1,0 +1,13 @@
+# Vystorm Menus for Iris
+# A Vystorm menu for Iris, which only has commands. Open it from the main menu (/vmenu) or with /irismenu. Every button sends Iris's own command as the player, so the player needs Iris's
+# own permission for it; buttons a player may not use are not shown. Works alone with Vystorm Core.
+# Once, on the first start, the Iris settings of VystormScreensBridge 1.0.0 (command-menus in its config.yml) are copied
+# here. After changes: /irismenu reload (permission vystormbridge.admin) or Vystorm Core's config editor.
+
+# The Iris menu (in the main menu and with /irismenu).
+enabled: true
+# Send commands with the plugin's prefix (iris:iris studio instead of iris studio), so another plugin with the
+# same command name cannot catch them. Switch off only if your server renames these commands.
+namespaced-commands: true
+# Write one console line per command the menu sends.
+log-commands: false

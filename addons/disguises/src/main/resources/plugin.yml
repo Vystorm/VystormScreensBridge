@@ -1,0 +1,13 @@
+name: VystormMenus-LibsDisguises
+version: '${version}'
+main: at.esoren.vystormmenus.disguises.AddonPlugin
+api-version: '1.20.6'
+author: Esoren
+depend: [vystorm_core]
+softdepend: [LibsDisguises]
+website: https://vystorm.net
+description: "A Vystorm menu for Lib's Disguises: every button sends Lib's Disguises's own command as the player, so Lib's Disguises's permissions apply. Needs Vystorm Core 0.90.0 and Lib's Disguises."
+commands:
+  disguisemenu:
+    description: Opens the Lib's Disguises menu (add "admin" for the admin page).
+    usage: /<command> [admin]

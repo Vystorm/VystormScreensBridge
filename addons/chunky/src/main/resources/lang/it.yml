@@ -1,0 +1,16 @@
+cmd:
+  chunky:
+    title: "Chunky"
+    desc: "Pregenera il mondo"
+    switch: "Menu per Chunky"
+    start: "Avvia"
+    pause: "Pausa"
+    continue: "Riprendi"
+    progress: "Avanzamento"
+    cancel: "Annulla tutto"
+    silent: "Modalità silenziosa"
+    reload: "Ricarica"
+    startborder: "Avviare dentro il confine"
+    selection: "Impostazioni attuali"
+    pattern: "Ordine dei chunk"
+    quiet: "Rapporto ogni … secondi"

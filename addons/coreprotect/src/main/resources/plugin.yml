@@ -1,0 +1,13 @@
+name: VystormMenus-CoreProtect
+version: '${version}'
+main: at.esoren.vystormmenus.coreprotect.AddonPlugin
+api-version: '1.20.6'
+author: Esoren
+depend: [vystorm_core]
+softdepend: [CoreProtect]
+website: https://vystorm.net
+description: "A Vystorm menu for CoreProtect: every button sends CoreProtect's own command as the player, so CoreProtect's permissions apply. Needs Vystorm Core 0.90.0 and CoreProtect."
+commands:
+  comenu:
+    description: Opens the CoreProtect menu.
+    usage: /<command>

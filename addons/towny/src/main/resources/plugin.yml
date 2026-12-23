@@ -1,0 +1,13 @@
+name: VystormMenus-Towny
+version: '${version}'
+main: at.esoren.vystormmenus.towny.AddonPlugin
+api-version: '1.20.6'
+author: Esoren
+depend: [vystorm_core]
+softdepend: [Towny]
+website: https://vystorm.net
+description: "A Vystorm menu for Towny: every button sends Towny's own command as the player, so Towny's permissions apply. Needs Vystorm Core 0.90.0 and Towny."
+commands:
+  townymenu:
+    description: Opens the Towny menu (add "admin" for the admin page).
+    usage: /<command> [admin]

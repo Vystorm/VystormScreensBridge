@@ -1,0 +1,16 @@
+cmd:
+  chunky:
+    title: "Chunky"
+    desc: "Prégénérer le monde"
+    switch: "Menu pour Chunky"
+    start: "Démarrer"
+    pause: "Pause"
+    continue: "Reprendre"
+    progress: "Progression"
+    cancel: "Tout annuler"
+    silent: "Mode silencieux"
+    reload: "Recharger"
+    startborder: "Démarrer dans la bordure"
+    selection: "Réglages actuels"
+    pattern: "Ordre des chunks"
+    quiet: "Rapport toutes les … s"

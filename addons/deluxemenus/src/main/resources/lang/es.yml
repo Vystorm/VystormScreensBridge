@@ -1,0 +1,9 @@
+cmd:
+  deluxemenus:
+    title: "DeluxeMenus"
+    desc: "Abre los menús del servidor"
+    switch: "Menú de DeluxeMenus"
+    open: "Abrir un menú"
+    openfor: "Abrir un menú para un jugador"
+    list: "Todos los menús"
+    reload: "Recargar"

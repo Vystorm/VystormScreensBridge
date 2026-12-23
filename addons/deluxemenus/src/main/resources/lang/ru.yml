@@ -1,0 +1,9 @@
+cmd:
+  deluxemenus:
+    title: "DeluxeMenus"
+    desc: "Открыть меню сервера"
+    switch: "Меню для DeluxeMenus"
+    open: "Открыть меню"
+    openfor: "Открыть меню игроку"
+    list: "Все меню"
+    reload: "Перезагрузить"

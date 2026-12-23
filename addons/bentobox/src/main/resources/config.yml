@@ -1,0 +1,57 @@
+# Vystorm Menus for BentoBox
+# Shows the chest menus of BentoBox as Vystorm shader menus. BentoBox keeps its real chest open on the server and gets
+# every click as before, so it works exactly as without this plugin. Players need Vystorm Core's resource pack
+# (Minecraft 26.2 or newer); everyone else keeps the normal chest. Vystorm Core's screens.inventories-exclude and
+# screens.off also apply. Needs only Vystorm Core 0.90.0 or newer (its menu-bridge section covers all other plugins).
+# Once, on the first start, the BentoBox settings of VystormScreensBridge 1.0.0 (plugins.BentoBox in its config.yml and its
+# learned storage menus, which go to Core's shared list) are copied here. After changes: /bentoboxscreens reload (or Vystorm Core's config editor).
+
+# Shader menus for BentoBox.
+enabled: true
+# Menus whose title contains one of these words stay chests.
+exclude-titles: []
+
+# Windows where players put in items from their own inventory always open as the normal chest with the inventory
+# (a screen has no player inventory): windows whose title contains one of input-window-titles, and windows that are
+# empty or hold only plain items, with free slots in the middle and no glass panes.
+chest-for-input-windows: true
+input-window-titles:
+  - disposal
+  - dispose
+  - trash
+  - garbage
+  - ender chest
+  - enderchest
+  - invsee
+  - kit editor
+  - kiteditor
+  - edit kit
+  - kit edit
+  - create kit
+  - backpack
+  - sell item
+
+# Menu titles and item texts with raw colour codes (&c, &#ff8800, {#ff8800}, <gradient:...>) show their colours.
+# Only colours and text styles are read, never clicks or links.
+format-text: true
+
+# Tiles show the enchantments and potion effects that the chest tooltip shows, unless the item hides them.
+tooltip-details: true
+
+# When a menu lets an item through (it is a storage), remember it and open it as a chest from then on.
+# The list is in plugins/vystorm_core/menu-bridge/learned.yml (shared with Core); /bentoboxscreens forget clears it.
+learn-storage-menus: true
+
+# Write one console line per opened menu: title, screen or chest and why.
+log-decisions: false
+
+# ---- The BentoBox menu (/islandmenu, also in the main menu /vmenu). Its buttons send BentoBox's own commands as
+# the player, so BentoBox's permissions apply; buttons a player may not use are not shown. "enabled" above
+# switches the menu too.
+# Buttons "Open BentoBox's own window": they run BentoBox's own command for that window as the player.
+own-windows: true
+# Send commands with the plugin's prefix, so another plugin with the same command name cannot catch them.
+# BentoBox registers its commands without a fixed prefix: its commands are always sent plain.
+namespaced-commands: true
+# Write one console line per command the menu sends.
+log-commands: false

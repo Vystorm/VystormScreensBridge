@@ -1,0 +1,12 @@
+cmd:
+  crazyauctions:
+    title: "Hôtel des ventes"
+    desc: "Vendre, enchérir, vos ventes"
+    switch: "Menu pour CrazyAuctions"
+    market: "Marché"
+    sell: "Vendre l'objet en main"
+    bid: "Mettre aux enchères"
+    expired: "Objets expirés"
+    listed: "Mes annonces"
+    view: "Annonces d'un joueur"
+    reload: "Recharger"

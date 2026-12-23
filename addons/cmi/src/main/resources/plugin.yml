@@ -1,0 +1,13 @@
+name: VystormMenus-CMI
+version: '${version}'
+main: at.esoren.vystormmenus.cmi.AddonPlugin
+api-version: '1.20.6'
+author: Esoren
+depend: [vystorm_core]
+softdepend: [CMI]
+website: https://vystorm.net
+description: "A Vystorm menu for CMI: every button sends CMI's own command as the player, so CMI's permissions apply. Needs Vystorm Core 0.90.0 and CMI."
+commands:
+  cmimenu:
+    description: Opens the CMI menu (add "admin" for the admin page).
+    usage: /<command> [admin]

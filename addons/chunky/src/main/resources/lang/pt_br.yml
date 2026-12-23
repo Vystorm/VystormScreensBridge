@@ -1,0 +1,16 @@
+cmd:
+  chunky:
+    title: "Chunky"
+    desc: "Pré-gerar o mundo"
+    switch: "Menu para Chunky"
+    start: "Iniciar"
+    pause: "Pausar"
+    continue: "Continuar"
+    progress: "Progresso"
+    cancel: "Cancelar tudo"
+    silent: "Modo silencioso"
+    reload: "Recarregar"
+    startborder: "Iniciar dentro da borda"
+    selection: "Configuração atual"
+    pattern: "Ordem dos chunks"
+    quiet: "Relatório a cada … s"

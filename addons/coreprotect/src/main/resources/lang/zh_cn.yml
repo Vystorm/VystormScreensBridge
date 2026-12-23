@@ -1,0 +1,14 @@
+cmd:
+  coreprotect:
+    title: "CoreProtect"
+    desc: "检查、查询和回滚"
+    switch: "CoreProtect 菜单"
+    inspect: "检查模式"
+    near: "附近"
+    lookup: "查询"
+    rollback: "回滚"
+    restore: "恢复"
+    undo: "撤销上次"
+    status: "状态"
+    purge: "删除旧数据"
+    reload: "重新加载"

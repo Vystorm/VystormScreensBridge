@@ -1,0 +1,17 @@
+name: VystormMenus-BentoBox
+version: '${version}'
+main: at.esoren.vystormmenus.bentobox.AddonPlugin
+api-version: '1.20.6'
+author: Esoren
+depend: [vystorm_core]
+softdepend: [BentoBox]
+website: https://vystorm.net
+description: "Shows the chest menus of BentoBox as Vystorm shader menus and adds a BentoBox menu (/islandmenu). BentoBox works exactly as before. Needs Vystorm Core 0.90.0 and BentoBox."
+commands:
+  bentoboxscreens:
+    description: Status, reload and learned storage menus of Vystorm Menus for BentoBox.
+    usage: /<command> [status|reload|forget]
+    permission: vystormbridge.admin
+  islandmenu:
+    description: Opens the BentoBox menu (add "admin" for the admin page).
+    usage: /<command> [admin]

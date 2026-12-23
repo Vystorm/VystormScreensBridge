@@ -1,55 +1,92 @@
-plugins { id 'java' }
-group = 'at.esoren'
-version = '1.0.0'
-repositories {
-    mavenCentral()
-    maven { url = 'https://repo.papermc.io/repository/maven-public/' }
-    // Public API artifacts of the plugins that get command menus (compile time only, never shipped)
-    maven { url = 'https://repo.essentialsx.net/releases/'; content { includeGroup 'net.essentialsx' } }
-    maven { url = 'https://maven.enginehub.org/repo/'; content { includeGroupByRegex 'com\\.sk89q.*'; includeGroupByRegex 'org\\.enginehub.*' } }
-    maven { url = 'https://maven.citizensnpcs.co/repo'; content { includeGroup 'net.citizensnpcs' } }
+// Vystorm Menus: one small plugin per target plugin. The menu bridge itself (decisions, screens, command menus,
+// config, migration, admin) is part of Vystorm Core since 0.90.0; each add-on only registers what it knows about its
+// target through api.gui().screens(). No shared code is shaded: every jar holds only its own classes.
+def addonVersion = '1.0.0'
+
+allprojects {
+    group = 'at.esoren'
+    repositories {
+        mavenCentral()
+        maven { url = 'https://repo.papermc.io/repository/maven-public/' }
+        // Public API artifacts of the plugins that get command menus (compile time only, never shipped)
+        maven { url = 'https://repo.essentialsx.net/releases/'; content { includeGroup 'net.essentialsx' } }
+        maven { url = 'https://maven.enginehub.org/repo/'; content { includeGroupByRegex 'com\\.sk89q.*'; includeGroupByRegex 'org\\.enginehub.*' } }
+        maven { url = 'https://maven.citizensnpcs.co/repo'; content { includeGroup 'net.citizensnpcs' } }
+    }
 }
-configurations {
-    pluginApis { transitive = false }
-    compileOnly.extendsFrom pluginApis
-    testImplementation.extendsFrom pluginApis
-}
-java { toolchain.languageVersion = JavaLanguageVersion.of(25) }
-def coreJar = files(providers.gradleProperty('vystormCoreJar').getOrElse('libs/Vystorm_Core.jar'))
-dependencies {
-    pluginApis 'net.essentialsx:EssentialsX:2.21.2'
-    pluginApis 'net.luckperms:api:5.5'
-    pluginApis 'com.sk89q.worldguard:worldguard-core:7.0.12@jar'
-    pluginApis 'com.sk89q.worldguard:worldguard-bukkit:7.0.12@jar'
-    pluginApis 'com.sk89q.worldedit:worldedit-core:7.3.6@jar'
-    pluginApis 'com.sk89q.worldedit:worldedit-bukkit:7.3.6@jar'
-    pluginApis 'net.citizensnpcs:citizensapi:2.0.45-SNAPSHOT'
-    compileOnly coreJar
-    testImplementation coreJar
-    compileOnly 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
-    testImplementation 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
-    testImplementation 'org.junit.jupiter:junit-jupiter:6.0.1'
-    testImplementation 'org.mockito:mockito-core:5.20.0'
-    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:6.0.1'
-}
-tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release = 21 }
+
+def coreJar = files(providers.gradleProperty('vystormCoreJar').getOrElse(rootProject.file('libs/Vystorm_Core.jar').path))
 def compatLibraries = file(providers.gradleProperty('paper1206Libraries').getOrElse((System.getProperty('user.home') + '/source/tools/smoke-1206/libraries')))
-tasks.register('compat1206', JavaCompile) {
-    group = 'verification'
-    description = 'Compiles main sources against Paper 1.20.6 with Java 21 bytecode.'
-    source = sourceSets.main.java
-    classpath = coreJar + configurations.pluginApis + fileTree(compatLibraries) { include '**/*.jar' }
-    destinationDirectory = layout.buildDirectory.dir('classes/java/compat1206')
-    javaCompiler = javaToolchains.compilerFor { languageVersion = JavaLanguageVersion.of(25) }
+
+/** The target plugin APIs a few add-ons read lists from (homes, regions, groups, NPCs). */
+def pluginApis = [
+        essentials: ['net.essentialsx:EssentialsX:2.21.2'],
+        worldguard: ['com.sk89q.worldguard:worldguard-core:7.0.12@jar', 'com.sk89q.worldguard:worldguard-bukkit:7.0.12@jar',
+                     'com.sk89q.worldedit:worldedit-core:7.3.6@jar', 'com.sk89q.worldedit:worldedit-bukkit:7.3.6@jar'],
+        luckperms : ['net.luckperms:api:5.5'],
+        citizens  : ['net.citizensnpcs:citizensapi:2.0.45-SNAPSHOT']]
+
+subprojects {
+    apply plugin: 'java'
+    java { toolchain.languageVersion = JavaLanguageVersion.of(25) }
+    tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8'; options.release = 21 }
 }
-tasks.register('apiKinds1206', Exec) {
-    group = 'verification'
-    description = 'Fails when the jar contains calls that end in an IncompatibleClassChangeError on Paper 1.20.6.'
-    dependsOn tasks.named('jar')
-    commandLine javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(25) }.get().executablePath.asFile.path,
-            file('gradle/ApiKindCheck.java').path, tasks.named('jar', Jar).get().archiveFile.get().asFile.path, compatLibraries.path
+
+configure(subprojects.findAll { it.path.startsWith(':addons:') }) {
+    def key = name
+    version = addonVersion
+    def pluginName = (file('src/main/resources/plugin.yml').text =~ /(?m)^name:\s*(\S+)/)[0][1]
+    configurations {
+        targetApis { transitive = false }
+        compileOnly.extendsFrom targetApis
+    }
+    dependencies {
+        compileOnly coreJar
+        compileOnly 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
+        (pluginApis[key] ?: []).each { targetApis it }
+    }
+    processResources {
+        exclude 'vystorm-menus-addon.yml'
+        inputs.property('version', project.version)
+        filesMatching('plugin.yml') { expand(version: project.version) }
+    }
+    tasks.named('jar') {
+        archiveFileName = "${pluginName}-${project.version}.jar"
+        from(rootProject.file('LICENSE'))
+    }
+    tasks.register('compat1206', JavaCompile) {
+        group = 'verification'
+        description = 'Compiles the add-on against Paper 1.20.6 with Java 21 bytecode.'
+        source = sourceSets.main.java
+        classpath = coreJar + configurations.targetApis + fileTree(compatLibraries) { include '**/*.jar' }
+        destinationDirectory = layout.buildDirectory.dir('classes/java/compat1206')
+        javaCompiler = javaToolchains.compilerFor { languageVersion = JavaLanguageVersion.of(25) }
+    }
+    tasks.register('apiKinds1206', Exec) {
+        group = 'verification'
+        description = 'Fails when the add-on contains calls that end in an IncompatibleClassChangeError on Paper 1.20.6.'
+        dependsOn tasks.named('jar')
+        commandLine javaToolchains.launcherFor { languageVersion = JavaLanguageVersion.of(25) }.get().executablePath.asFile.path,
+                rootProject.file('gradle/ApiKindCheck.java').path, tasks.named('jar', Jar).get().archiveFile.get().asFile.path, compatLibraries.path
+    }
+    check { dependsOn tasks.named('compat1206'), tasks.named('apiKinds1206') }
 }
-check { dependsOn tasks.named('compat1206'), tasks.named('apiKinds1206') }
-test { useJUnitPlatform() }
-processResources { inputs.property('version', project.version); filesMatching('plugin.yml') { expand(version: project.version) } }
-jar { archiveFileName = "VystormScreensBridge-${project.version}.jar"; from('LICENSE') }
+
+// The tests: Core's menu classes (package-private, so the tests share their package) with every add-on's definitions.
+project(':tests') {
+    def addons = rootProject.subprojects.findAll { it.path.startsWith(':addons:') }
+    dependencies {
+        addons.each { testImplementation project(it.path) }
+        testImplementation coreJar
+        testImplementation 'io.papermc.paper:paper-api:1.21.11-R0.1-SNAPSHOT'
+        pluginApis.values().flatten().each { testImplementation(it) { transitive = false } }
+        testImplementation 'org.junit.jupiter:junit-jupiter:6.0.1'
+        testImplementation 'org.mockito:mockito-core:5.20.0'
+        testRuntimeOnly 'org.junit.platform:junit-platform-launcher:6.0.1'
+    }
+    test {
+        useJUnitPlatform()
+        // the tests also read the add-ons' plugin.yml, config.yml and lang files
+        systemProperty 'repo.root', rootDir.path
+    }
+}

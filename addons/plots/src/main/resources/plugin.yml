@@ -1,0 +1,13 @@
+name: VystormMenus-PlotSquared
+version: '${version}'
+main: at.esoren.vystormmenus.plots.AddonPlugin
+api-version: '1.20.6'
+author: Esoren
+depend: [vystorm_core]
+softdepend: [PlotSquared]
+website: https://vystorm.net
+description: "A Vystorm menu for PlotSquared: every button sends PlotSquared's own command as the player, so PlotSquared's permissions apply. Needs Vystorm Core 0.90.0 and PlotSquared."
+commands:
+  plotmenu:
+    description: Opens the PlotSquared menu (add "admin" for the admin page).
+    usage: /<command> [admin]

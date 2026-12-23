@@ -1,0 +1,16 @@
+cmd:
+  chunky:
+    title: "Chunky"
+    desc: "Pre-generate the world"
+    switch: "Menu for Chunky"
+    start: "Start"
+    pause: "Pause"
+    continue: "Continue"
+    progress: "Progress"
+    cancel: "Cancel all"
+    silent: "Quiet mode"
+    reload: "Reload"
+    startborder: "Start inside world border"
+    selection: "Current settings"
+    pattern: "Order of chunks"
+    quiet: "Report every … seconds"

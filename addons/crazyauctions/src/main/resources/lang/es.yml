@@ -1,0 +1,12 @@
+cmd:
+  crazyauctions:
+    title: "Casa de subastas"
+    desc: "Vende, puja y consulta tus subastas"
+    switch: "Menú de CrazyAuctions"
+    market: "Mercado"
+    sell: "Vender objeto en mano"
+    bid: "Subastar objeto en mano"
+    expired: "Objetos caducados"
+    listed: "Mis anuncios"
+    view: "Anuncios de un jugador"
+    reload: "Recargar"

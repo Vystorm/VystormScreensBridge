@@ -1,0 +1,16 @@
+cmd:
+  chunky:
+    title: "Chunky"
+    desc: "Заранее сгенерировать мир"
+    switch: "Меню для Chunky"
+    start: "Начать"
+    pause: "Пауза"
+    continue: "Продолжить"
+    progress: "Прогресс"
+    cancel: "Отменить всё"
+    silent: "Тихий режим"
+    reload: "Перезагрузить"
+    startborder: "Старт внутри границы мира"
+    selection: "Текущие настройки"
+    pattern: "Порядок чанков"
+    quiet: "Отчёт каждые … с"

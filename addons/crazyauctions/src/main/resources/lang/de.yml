@@ -1,0 +1,12 @@
+cmd:
+  crazyauctions:
+    title: "Auktionshaus"
+    desc: "Verkaufen, bieten, eigene Auktionen"
+    switch: "Menü für CrazyAuctions"
+    market: "Markt"
+    sell: "Item in der Hand verkaufen"
+    bid: "Item in der Hand versteigern"
+    expired: "Abgelaufene Items"
+    listed: "Meine Angebote"
+    view: "Angebote eines Spielers"
+    reload: "Neu laden"

@@ -1,0 +1,14 @@
+# Vystorm Menus for Lib's Disguises
+# A Vystorm menu for Lib's Disguises, which only has commands. Open it from the main menu (/vmenu) or with /disguisemenu
+# (admins: /disguisemenu admin). Every button sends Lib's Disguises's own command as the player, so the player needs Lib's Disguises's
+# own permission for it; buttons a player may not use are not shown. Works alone with Vystorm Core.
+# Once, on the first start, the Lib's Disguises settings of VystormScreensBridge 1.0.0 (command-menus in its config.yml) are copied
+# here. After changes: /disguisemenu reload (permission vystormbridge.admin) or Vystorm Core's config editor.
+
+# The Lib's Disguises menu (in the main menu and with /disguisemenu).
+enabled: true
+# Send commands with the plugin's prefix (libsdisguises:disguise instead of disguise), so another plugin with the
+# same command name cannot catch them. Switch off only if your server renames these commands.
+namespaced-commands: true
+# Write one console line per command the menu sends.
+log-commands: false

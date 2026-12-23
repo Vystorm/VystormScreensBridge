@@ -1,0 +1,14 @@
+cmd:
+  coreprotect:
+    title: "CoreProtect"
+    desc: "Inspect, look up and roll back"
+    switch: "Menu for CoreProtect"
+    inspect: "Inspector"
+    near: "Nearby"
+    lookup: "Look up"
+    rollback: "Roll back"
+    restore: "Restore"
+    undo: "Undo last"
+    status: "Status"
+    purge: "Delete old data"
+    reload: "Reload"

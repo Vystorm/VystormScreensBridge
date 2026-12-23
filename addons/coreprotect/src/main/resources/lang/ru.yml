@@ -1,0 +1,14 @@
+cmd:
+  coreprotect:
+    title: "CoreProtect"
+    desc: "Проверка, поиск и откат"
+    switch: "Меню для CoreProtect"
+    inspect: "Инспектор"
+    near: "Рядом"
+    lookup: "Поиск"
+    rollback: "Откатить"
+    restore: "Восстановить"
+    undo: "Отменить последнее"
+    status: "Статус"
+    purge: "Удалить старые данные"
+    reload: "Перезагрузить"

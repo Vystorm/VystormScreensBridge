@@ -1,0 +1,4 @@
+# Build marker of a Vystorm Menus add-on module (not shipped in the jar): its key, kind and target plugin.
+key: cmi
+kind: command
+target: CMI

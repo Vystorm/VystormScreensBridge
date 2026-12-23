@@ -1,0 +1,12 @@
+cmd:
+  crazycrates:
+    title: "宝箱"
+    desc: "宝箱和钥匙"
+    switch: "CrazyCrates 菜单"
+    crates: "所有宝箱"
+    keys: "我的钥匙"
+    give: "给予钥匙"
+    open: "打开宝箱"
+    set: "在注视的方块放置宝箱"
+    list: "宝箱列表"
+    reload: "重新加载"

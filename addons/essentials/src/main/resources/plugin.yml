@@ -1,0 +1,13 @@
+name: VystormMenus-EssentialsX
+version: '${version}'
+main: at.esoren.vystormmenus.essentials.AddonPlugin
+api-version: '1.20.6'
+author: Esoren
+depend: [vystorm_core]
+softdepend: [Essentials, EssentialsSpawn]
+website: https://vystorm.net
+description: "A Vystorm menu for EssentialsX: every button sends EssentialsX's own command as the player, so EssentialsX's permissions apply. Needs Vystorm Core 0.90.0 and EssentialsX."
+commands:
+  essmenu:
+    description: Opens the EssentialsX menu (add "admin" for the admin page).
+    usage: /<command> [admin]

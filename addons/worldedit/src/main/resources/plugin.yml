@@ -1,0 +1,13 @@
+name: VystormMenus-WorldEdit
+version: '${version}'
+main: at.esoren.vystormmenus.worldedit.AddonPlugin
+api-version: '1.20.6'
+author: Esoren
+depend: [vystorm_core]
+softdepend: [WorldEdit]
+website: https://vystorm.net
+description: "A Vystorm menu for WorldEdit: every button sends WorldEdit's own command as the player, so WorldEdit's permissions apply. Needs Vystorm Core 0.90.0 and WorldEdit."
+commands:
+  wemenu:
+    description: Opens the WorldEdit menu (add "admin" for the admin page).
+    usage: /<command> [admin]

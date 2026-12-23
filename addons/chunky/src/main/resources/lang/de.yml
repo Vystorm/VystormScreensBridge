@@ -1,0 +1,16 @@
+cmd:
+  chunky:
+    title: "Chunky"
+    desc: "Welt vorab erzeugen"
+    switch: "Menü für Chunky"
+    start: "Starten"
+    pause: "Pausieren"
+    continue: "Fortsetzen"
+    progress: "Fortschritt"
+    cancel: "Alles abbrechen"
+    silent: "Leiser Modus"
+    reload: "Neu laden"
+    startborder: "Innerhalb der Weltgrenze starten"
+    selection: "Aktuelle Einstellungen"
+    pattern: "Reihenfolge der Chunks"
+    quiet: "Meldung alle … Sekunden"

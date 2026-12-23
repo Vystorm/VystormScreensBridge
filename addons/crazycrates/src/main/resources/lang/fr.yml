@@ -1,0 +1,12 @@
+cmd:
+  crazycrates:
+    title: "Caisses"
+    desc: "Caisses et clés"
+    switch: "Menu pour CrazyCrates"
+    crates: "Toutes les caisses"
+    keys: "Mes clés"
+    give: "Donner des clés"
+    open: "Ouvrir une caisse"
+    set: "Placer la caisse ici"
+    list: "Liste des caisses"
+    reload: "Recharger"

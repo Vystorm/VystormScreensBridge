@@ -1,0 +1,12 @@
+cmd:
+  crazyauctions:
+    title: "拍卖行"
+    desc: "出售、竞拍和查看拍卖"
+    switch: "CrazyAuctions 菜单"
+    market: "市场"
+    sell: "出售手中物品"
+    bid: "拍卖手中物品"
+    expired: "过期物品"
+    listed: "我的上架"
+    view: "玩家的上架"
+    reload: "重新加载"

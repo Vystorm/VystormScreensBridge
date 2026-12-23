@@ -1,0 +1,16 @@
+cmd:
+  chunky:
+    title: "Chunky"
+    desc: "预生成世界"
+    switch: "Chunky 菜单"
+    start: "开始"
+    pause: "暂停"
+    continue: "继续"
+    progress: "进度"
+    cancel: "全部取消"
+    silent: "静默模式"
+    reload: "重新加载"
+    startborder: "在世界边界内开始"
+    selection: "当前设置"
+    pattern: "区块顺序"
+    quiet: "每…秒报告"

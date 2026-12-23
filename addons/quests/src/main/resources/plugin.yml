@@ -1,0 +1,14 @@
+name: VystormMenus-Quests
+version: '${version}'
+main: at.esoren.vystormmenus.quests.AddonPlugin
+api-version: '1.20.6'
+author: Esoren
+depend: [vystorm_core]
+softdepend: [Quests]
+website: https://vystorm.net
+description: "Shows the chest menus of Quests as Vystorm shader menus. Quests works exactly as before. Needs Vystorm Core 0.90.0 and Quests."
+commands:
+  questsscreens:
+    description: Status, reload and learned storage menus of Vystorm Menus for Quests.
+    usage: /<command> [status|reload|forget]
+    permission: vystormbridge.admin

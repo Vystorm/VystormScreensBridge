@@ -1,0 +1,13 @@
+name: VystormMenus-Chunky
+version: '${version}'
+main: at.esoren.vystormmenus.chunky.AddonPlugin
+api-version: '1.20.6'
+author: Esoren
+depend: [vystorm_core]
+softdepend: [Chunky]
+website: https://vystorm.net
+description: "A Vystorm menu for Chunky: every button sends Chunky's own command as the player, so Chunky's permissions apply. Needs Vystorm Core 0.90.0 and Chunky."
+commands:
+  chunkymenu:
+    description: Opens the Chunky menu.
+    usage: /<command>

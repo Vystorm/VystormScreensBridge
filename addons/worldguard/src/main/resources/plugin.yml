@@ -1,0 +1,13 @@
+name: VystormMenus-WorldGuard
+version: '${version}'
+main: at.esoren.vystormmenus.worldguard.AddonPlugin
+api-version: '1.20.6'
+author: Esoren
+depend: [vystorm_core]
+softdepend: [WorldGuard]
+website: https://vystorm.net
+description: "A Vystorm menu for WorldGuard: every button sends WorldGuard's own command as the player, so WorldGuard's permissions apply. Needs Vystorm Core 0.90.0 and WorldGuard."
+commands:
+  wgmenu:
+    description: Opens the WorldGuard menu (add "admin" for the admin page).
+    usage: /<command> [admin]

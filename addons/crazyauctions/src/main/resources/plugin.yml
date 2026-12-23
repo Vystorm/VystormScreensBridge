@@ -1,0 +1,17 @@
+name: VystormMenus-CrazyAuctions
+version: '${version}'
+main: at.esoren.vystormmenus.crazyauctions.AddonPlugin
+api-version: '1.20.6'
+author: Esoren
+depend: [vystorm_core]
+softdepend: [CrazyAuctions]
+website: https://vystorm.net
+description: "Shows the chest menus of CrazyAuctions as Vystorm shader menus and adds a CrazyAuctions menu (/auctionmenu). CrazyAuctions works exactly as before. Needs Vystorm Core 0.90.0 and CrazyAuctions."
+commands:
+  crazyauctionsscreens:
+    description: Status, reload and learned storage menus of Vystorm Menus for CrazyAuctions.
+    usage: /<command> [status|reload|forget]
+    permission: vystormbridge.admin
+  auctionmenu:
+    description: Opens the CrazyAuctions menu (add "admin" for the admin page).
+    usage: /<command> [admin]

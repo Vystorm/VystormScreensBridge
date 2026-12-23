@@ -1,0 +1,12 @@
+cmd:
+  crazycrates:
+    title: "Kisten"
+    desc: "Kisten und Schlüssel"
+    switch: "Menü für CrazyCrates"
+    crates: "Alle Kisten"
+    keys: "Meine Schlüssel"
+    give: "Schlüssel geben"
+    open: "Kiste öffnen"
+    set: "Kiste am Blick-Block setzen"
+    list: "Kistenliste"
+    reload: "Neu laden"

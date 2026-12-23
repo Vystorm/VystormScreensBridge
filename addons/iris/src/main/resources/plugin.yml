@@ -1,0 +1,13 @@
+name: VystormMenus-Iris
+version: '${version}'
+main: at.esoren.vystormmenus.iris.AddonPlugin
+api-version: '1.20.6'
+author: Esoren
+depend: [vystorm_core]
+softdepend: [Iris]
+website: https://vystorm.net
+description: "A Vystorm menu for Iris: every button sends Iris's own command as the player, so Iris's permissions apply. Needs Vystorm Core 0.90.0 and Iris."
+commands:
+  irismenu:
+    description: Opens the Iris menu.
+    usage: /<command>

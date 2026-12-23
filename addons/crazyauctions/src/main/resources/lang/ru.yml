@@ -1,0 +1,12 @@
+cmd:
+  crazyauctions:
+    title: "Аукцион"
+    desc: "Продажа, ставки, ваши лоты"
+    switch: "Меню для CrazyAuctions"
+    market: "Рынок"
+    sell: "Продать предмет в руке"
+    bid: "Выставить на торги"
+    expired: "Истёкшие лоты"
+    listed: "Мои лоты"
+    view: "Лоты игрока"
+    reload: "Перезагрузить"

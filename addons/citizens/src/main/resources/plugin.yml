@@ -1,0 +1,13 @@
+name: VystormMenus-Citizens
+version: '${version}'
+main: at.esoren.vystormmenus.citizens.AddonPlugin
+api-version: '1.20.6'
+author: Esoren
+depend: [vystorm_core]
+softdepend: [Citizens]
+website: https://vystorm.net
+description: "A Vystorm menu for Citizens: every button sends Citizens's own command as the player, so Citizens's permissions apply. Needs Vystorm Core 0.90.0 and Citizens."
+commands:
+  npcmenu:
+    description: Opens the Citizens menu.
+    usage: /<command>

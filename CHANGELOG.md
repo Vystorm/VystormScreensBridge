@@ -1,5 +1,45 @@
 # Changelog
 
+## Unreleased (add-ons 1.0.0, need Vystorm Core 0.90.0)
+
+- More buttons in every command menu: about 80 documented everyday and admin commands that were missing (WorldEdit
+  shapes and brushes, Multiverse import, clone and remove, Chunky patterns and world border, GriefPrevention drops and
+  pets, mcMMO party and purge, PlotSquared alias, like and buy, Citizens NPC settings, CMI pay, kick, mute and ban,
+  Towny spawn, home block, plot types, friends and allies, and more). Dangerous ones ask first.
+- New menus in four chest add-ons: `/dmmenu` (open any DeluxeMenus menu for yourself or a player, the list comes from
+  DeluxeMenus' own config), `/auctionmenu` (CrazyAuctions: market, sell or bid the item in hand, expired and listed items),
+  `/islandmenu` (BentoBox with BSkyBlock: island, home, team, visitors, bans; admin info, teleport, delete) and
+  `/cratesmenu` (CrazyCrates: crates and keys; admin give keys with a crate list, open, place, reload). The add-on's
+  `enabled` switch covers both parts.
+- Chest menus: the CrazyCrates "Menu" button is shown as Back.
+- Checked against the official sources of the current releases: CrazyCrates 5.2 "My keys" sends `/keys`, "Open a crate"
+  asks for the key type (required since 5.x), "Give keys" also shows for `crazycrates.givekey` and the crate window needs
+  `crazycrates.gui`; CrazyAuctions 1.7.0 windows have no holder class, so all of its windows are taken; BentoBox admin
+  info uses `bskyblock.mod.info`; Multiverse sends `/mv coordinates` (the short form is a legacy alias that can be off);
+  GriefPrevention "Delete all admin claims" shows only with `griefprevention.adminclaims`.
+- The main code is part of Vystorm Core 0.90.0. Core can show the chest menus of plugins without an add-on, off for
+  every plugin until an admin switches it on per plugin (`/vadmin menubridge` in game: one switch per installed plugin;
+  `menu-bridge.plugins` in Core's config.yml). Plugins with an add-on always use the add-on. The VystormScreensBridge plugin is no longer needed;
+  Core takes over its settings and learned menus once. The add-ons are small jars that depend only on Vystorm Core.
+- One plugin per job: the menus for
+  DeluxeMenus, Quests, CrazyAuctions, BentoBox and CrazyCrates and the command menus for EssentialsX, WorldGuard,
+  WorldEdit, CoreProtect, Multiverse, LuckPerms, Chunky, GriefPrevention, mcMMO, Lib's Disguises, PlotSquared,
+  Citizens, Heroes, CMI, Iris and Towny are now separate jars (VystormMenus-<Plugin>). Install only the ones you use;
+  each works with Vystorm Core alone and switches itself off with one console line when its plugin is missing.
+- While an add-on is installed, Core's own menu bridge leaves that plugin's menus to it.
+- Updating from 1.0.0: each add-on copies its settings (and learned storage menus) from VystormScreensBridge's
+  config.yml on its first start.
+- Admin commands: `/vadmin menubridge status|reload|forget` (Core), `/<plugin>screens status|reload|forget` for the chest
+  add-ons, `/<menu> reload` for the menus.
+
+- Colour codes that another plugin left unparsed in a menu title or item text (`&c`, `&#ff8800`, `{#ff8800}`,
+  `<gradient:...>`) show as colours on the screen. Only colours and text styles are read, never clicks or links.
+  Switch: `format-text`.
+- Tiles show the enchantments, stored book enchantments and potion effects that the chest tooltip shows (auction and
+  shop menus), unless the item hides them with its own flags. Switch: `tooltip-details`.
+- Spigot servers: screen titles show the menu's real title with its colours instead of "Chest".
+- The bridge is taken out of Vystorm Core when the plugin is disabled or reloaded.
+
 ## 1.0.0 - 2026-12-14
 
 First release. Needs Vystorm Core 0.87.0 or newer.

@@ -1,0 +1,14 @@
+cmd:
+  coreprotect:
+    title: "CoreProtect"
+    desc: "Prüfen, nachsehen und zurücksetzen"
+    switch: "Menü für CoreProtect"
+    inspect: "Inspektor"
+    near: "In der Nähe"
+    lookup: "Nachsehen"
+    rollback: "Zurücksetzen"
+    restore: "Wiederherstellen"
+    undo: "Letztes rückgängig"
+    status: "Status"
+    purge: "Alte Daten löschen"
+    reload: "Neu laden"

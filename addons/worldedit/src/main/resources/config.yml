@@ -1,0 +1,14 @@
+# Vystorm Menus for WorldEdit
+# A Vystorm menu for WorldEdit, which only has commands. Open it from the main menu (/vmenu) or with /wemenu
+# (admins: /wemenu admin). Every button sends WorldEdit's own command as the player, so the player needs WorldEdit's
+# own permission for it; buttons a player may not use are not shown. Works alone with Vystorm Core.
+# Once, on the first start, the WorldEdit settings of VystormScreensBridge 1.0.0 (command-menus in its config.yml) are copied
+# here. After changes: /wemenu reload (permission vystormbridge.admin) or Vystorm Core's config editor.
+
+# The WorldEdit menu (in the main menu and with /wemenu).
+enabled: true
+# Send commands with the plugin's prefix (worldedit:/pos1 instead of /pos1), so another plugin with the
+# same command name cannot catch them. Switch off only if your server renames these commands.
+namespaced-commands: true
+# Write one console line per command the menu sends.
+log-commands: false

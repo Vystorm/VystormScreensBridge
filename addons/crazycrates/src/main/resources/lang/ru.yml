@@ -1,0 +1,12 @@
+cmd:
+  crazycrates:
+    title: "Ящики"
+    desc: "Ящики и ключи"
+    switch: "Меню для CrazyCrates"
+    crates: "Все ящики"
+    keys: "Мои ключи"
+    give: "Выдать ключи"
+    open: "Открыть ящик"
+    set: "Поставить ящик на блок"
+    list: "Список ящиков"
+    reload: "Перезагрузить"

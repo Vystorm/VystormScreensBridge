@@ -1,1 +1,4 @@
-rootProject.name = 'VystormScreensBridge'
+rootProject.name = 'VystormMenus'
+// addons/<key>: one plugin per target (it needs only Vystorm Core 0.90.0+). tests: the menu definitions and texts.
+file('addons').eachDir { dir -> if (new File(dir, 'src/main/resources/vystorm-menus-addon.yml').isFile()) include "addons:${dir.name}" }
+include 'tests'

@@ -1,0 +1,17 @@
+# Vystorm Menus for Heroes
+# A Vystorm menu for Heroes, which only has commands. Open it from the main menu (/vmenu) or with /heroesmenu
+# (admins: /heroesmenu admin). Every button sends Heroes's own command as the player, so the player needs Heroes's
+# own permission for it; buttons a player may not use are not shown. Works alone with Vystorm Core.
+# Once, on the first start, the Heroes settings of VystormScreensBridge 1.0.0 (command-menus in its config.yml) are copied
+# here. After changes: /heroesmenu reload (permission vystormbridge.admin) or Vystorm Core's config editor.
+
+# The Heroes menu (in the main menu and with /heroesmenu).
+enabled: true
+# Buttons "Open Heroes's own window": they run Heroes's own command for its window as the player and show only
+# with that command's permission. The window then shows as a shader menu through Vystorm Core's menu bridge.
+own-windows: true
+# Send commands with the plugin's prefix (heroes:hero choose instead of hero choose), so another plugin with the
+# same command name cannot catch them. Switch off only if your server renames these commands.
+namespaced-commands: true
+# Write one console line per command the menu sends.
+log-commands: false
