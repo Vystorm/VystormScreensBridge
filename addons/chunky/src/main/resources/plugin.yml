@@ -2,6 +2,7 @@ name: VystormMenus-Chunky
 version: '${version}'
 main: at.esoren.vystormmenus.chunky.AddonPlugin
 api-version: '1.20.6'
+folia-supported: true
 author: Esoren
 depend: [vystorm_core]
 softdepend: [Chunky]

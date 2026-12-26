@@ -1,6 +1,13 @@
 # Changelog
 
-## Unreleased (add-ons 1.0.0, need Vystorm Core 0.90.0)
+## Add-ons 1.0.1 - 2026-12-26 (need Vystorm Core 0.90.0)
+
+- All 21 add-ons now load on Folia (`folia-supported: true`), like Vystorm Core itself. They only register their menus
+  with Core and read lists from their target plugin when a menu opens, so nothing else changes.
+- LuckPerms menu: the buttons that set a permission now say "Set player permission" and "Set group permission"
+  (German: "Spielerrecht setzen", "Gruppenrecht setzen") instead of "Player right" and "Group right".
+
+## Add-ons 1.0.0 - 2026-12-24 (need Vystorm Core 0.90.0)
 
 - More buttons in every command menu: about 80 documented everyday and admin commands that were missing (WorldEdit
   shapes and brushes, Multiverse import, clone and remove, Chunky patterns and world border, GriefPrevention drops and

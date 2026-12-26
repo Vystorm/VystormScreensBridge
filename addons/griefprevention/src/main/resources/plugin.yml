@@ -2,6 +2,7 @@ name: VystormMenus-GriefPrevention
 version: '${version}'
 main: at.esoren.vystormmenus.griefprevention.AddonPlugin
 api-version: '1.20.6'
+folia-supported: true
 author: Esoren
 depend: [vystorm_core]
 softdepend: [GriefPrevention]

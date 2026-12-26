@@ -2,6 +2,7 @@ name: VystormMenus-Iris
 version: '${version}'
 main: at.esoren.vystormmenus.iris.AddonPlugin
 api-version: '1.20.6'
+folia-supported: true
 author: Esoren
 depend: [vystorm_core]
 softdepend: [Iris]

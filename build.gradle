@@ -1,7 +1,7 @@
 // Vystorm Menus: one small plugin per target plugin. The menu bridge itself (decisions, screens, command menus,
 // config, migration, admin) is part of Vystorm Core since 0.90.0; each add-on only registers what it knows about its
 // target through api.gui().screens(). No shared code is shaded: every jar holds only its own classes.
-def addonVersion = '1.0.0'
+def addonVersion = '1.0.1'
 
 allprojects {
     group = 'at.esoren'

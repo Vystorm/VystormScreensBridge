@@ -2,6 +2,7 @@ name: VystormMenus-WorldGuard
 version: '${version}'
 main: at.esoren.vystormmenus.worldguard.AddonPlugin
 api-version: '1.20.6'
+folia-supported: true
 author: Esoren
 depend: [vystorm_core]
 softdepend: [WorldGuard]
