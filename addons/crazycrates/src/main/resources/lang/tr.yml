@@ -1,0 +1,12 @@
+cmd:
+  crazycrates:
+    title: "Sandıklar"
+    desc: "Sandıklar ve anahtarlar"
+    switch: "CrazyCrates menüsü"
+    crates: "Tüm sandıklar"
+    keys: "Anahtarlarım"
+    give: "Anahtar ver"
+    open: "Sandık aç"
+    set: "Bakılan bloğa sandık yerleştir"
+    list: "Sandık listesi"
+    reload: "Yeniden yükle"

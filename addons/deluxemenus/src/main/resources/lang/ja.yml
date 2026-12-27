@@ -1,0 +1,9 @@
+cmd:
+  deluxemenus:
+    title: "DeluxeMenus"
+    desc: "サーバーのメニューを開く"
+    switch: "DeluxeMenusメニュー"
+    open: "メニューを開く"
+    openfor: "プレイヤー用にメニューを開く"
+    list: "すべてのメニュー"
+    reload: "再読み込み"

@@ -1,0 +1,14 @@
+cmd:
+  coreprotect:
+    title: "CoreProtect"
+    desc: "조사, 검색, 롤백"
+    switch: "CoreProtect 메뉴"
+    inspect: "조사 도구"
+    near: "근처"
+    lookup: "검색"
+    rollback: "롤백"
+    restore: "복원"
+    undo: "마지막 취소"
+    status: "상태"
+    purge: "오래된 데이터 삭제"
+    reload: "새로고침"

@@ -1,0 +1,16 @@
+cmd:
+  chunky:
+    title: "Chunky"
+    desc: "ワールドを事前生成"
+    switch: "Chunkyメニュー"
+    start: "開始"
+    pause: "一時停止"
+    continue: "再開"
+    progress: "進行状況"
+    cancel: "すべて中止"
+    silent: "サイレントモード"
+    reload: "再読み込み"
+    startborder: "ワールド境界内で開始"
+    selection: "現在の設定"
+    pattern: "チャンクの順序"
+    quiet: "…秒ごとに報告"

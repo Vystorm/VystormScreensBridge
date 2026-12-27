@@ -1,0 +1,12 @@
+cmd:
+  crazycrates:
+    title: "Skrzynie"
+    desc: "Skrzynie i klucze"
+    switch: "Menu CrazyCrates"
+    crates: "Wszystkie skrzynie"
+    keys: "Moje klucze"
+    give: "Daj klucze"
+    open: "Otwórz skrzynię"
+    set: "Postaw skrzynię na patrzonym bloku"
+    list: "Lista skrzyń"
+    reload: "Przeładuj"

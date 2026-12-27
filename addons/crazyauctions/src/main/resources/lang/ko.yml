@@ -1,0 +1,12 @@
+cmd:
+  crazyauctions:
+    title: "경매장"
+    desc: "판매, 입찰, 내 경매 확인"
+    switch: "CrazyAuctions 메뉴"
+    market: "시장"
+    sell: "손의 아이템 판매"
+    bid: "손의 아이템 경매"
+    expired: "만료된 아이템"
+    listed: "내 목록"
+    view: "플레이어의 목록"
+    reload: "새로고침"

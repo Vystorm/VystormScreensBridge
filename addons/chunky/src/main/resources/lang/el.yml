@@ -1,0 +1,16 @@
+cmd:
+  chunky:
+    title: "Chunky"
+    desc: "Προδημιουργία του κόσμου"
+    switch: "Μενού Chunky"
+    start: "Έναρξη"
+    pause: "Παύση"
+    continue: "Συνέχεια"
+    progress: "Πρόοδος"
+    cancel: "Ακύρωση όλων"
+    silent: "Αθόρυβη λειτουργία"
+    reload: "Επαναφόρτωση"
+    startborder: "Έναρξη εντός του ορίου κόσμου"
+    selection: "Τρέχουσες ρυθμίσεις"
+    pattern: "Σειρά των chunk"
+    quiet: "Αναφορά κάθε … δευτερόλεπτα"

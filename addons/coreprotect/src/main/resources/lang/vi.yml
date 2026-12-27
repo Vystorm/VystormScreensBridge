@@ -1,0 +1,14 @@
+cmd:
+  coreprotect:
+    title: "CoreProtect"
+    desc: "Kiểm tra, tra cứu và hoàn tác"
+    switch: "Menu CoreProtect"
+    inspect: "Công cụ kiểm tra"
+    near: "Gần đây"
+    lookup: "Tra cứu"
+    rollback: "Hoàn tác"
+    restore: "Khôi phục"
+    undo: "Hoàn tác lần cuối"
+    status: "Trạng thái"
+    purge: "Xóa dữ liệu cũ"
+    reload: "Tải lại"

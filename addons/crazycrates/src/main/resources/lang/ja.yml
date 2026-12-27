@@ -1,0 +1,12 @@
+cmd:
+  crazycrates:
+    title: "クレート"
+    desc: "クレートとキー"
+    switch: "CrazyCratesメニュー"
+    crates: "すべてのクレート"
+    keys: "自分のキー"
+    give: "キーを渡す"
+    open: "クレートを開ける"
+    set: "見ているブロックにクレートを設置"
+    list: "クレート一覧"
+    reload: "再読み込み"

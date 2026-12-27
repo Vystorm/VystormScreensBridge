@@ -1,0 +1,14 @@
+cmd:
+  coreprotect:
+    title: "CoreProtect"
+    desc: "Έλεγχος, αναζήτηση και επαναφορά"
+    switch: "Μενού CoreProtect"
+    inspect: "Επιθεωρητής"
+    near: "Κοντά"
+    lookup: "Αναζήτηση"
+    rollback: "Επαναφορά"
+    restore: "Επαναφορά"
+    undo: "Αναίρεση τελευταίου"
+    status: "Κατάσταση"
+    purge: "Διαγραφή παλιών δεδομένων"
+    reload: "Επαναφόρτωση"

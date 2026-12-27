@@ -1,0 +1,12 @@
+cmd:
+  crazyauctions:
+    title: "Veilinghuis"
+    desc: "Verkopen, bieden en je veilingen bekijken"
+    switch: "Menu voor CrazyAuctions"
+    market: "Markt"
+    sell: "Item in hand verkopen"
+    bid: "Item in hand veilen"
+    expired: "Verlopen items"
+    listed: "Mijn advertenties"
+    view: "Advertenties van een speler"
+    reload: "Herladen"

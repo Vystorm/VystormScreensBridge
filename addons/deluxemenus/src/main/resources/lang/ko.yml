@@ -1,0 +1,9 @@
+cmd:
+  deluxemenus:
+    title: "DeluxeMenus"
+    desc: "서버 메뉴 열기"
+    switch: "DeluxeMenus 메뉴"
+    open: "메뉴 열기"
+    openfor: "플레이어에게 메뉴 열기"
+    list: "모든 메뉴"
+    reload: "새로고침"

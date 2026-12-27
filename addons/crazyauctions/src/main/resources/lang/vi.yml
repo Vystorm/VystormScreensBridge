@@ -1,0 +1,12 @@
+cmd:
+  crazyauctions:
+    title: "Nhà đấu giá"
+    desc: "Bán, đặt giá và xem phiên của bạn"
+    switch: "Menu CrazyAuctions"
+    market: "Chợ"
+    sell: "Bán vật phẩm đang cầm"
+    bid: "Đấu giá vật phẩm đang cầm"
+    expired: "Vật phẩm hết hạn"
+    listed: "Danh sách của tôi"
+    view: "Danh sách của người chơi"
+    reload: "Tải lại"

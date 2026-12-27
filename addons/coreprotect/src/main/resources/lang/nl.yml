@@ -1,0 +1,14 @@
+cmd:
+  coreprotect:
+    title: "CoreProtect"
+    desc: "Inspecteren, opzoeken en terugdraaien"
+    switch: "Menu voor CoreProtect"
+    inspect: "Inspecteur"
+    near: "In de buurt"
+    lookup: "Opzoeken"
+    rollback: "Terugdraaien"
+    restore: "Herstellen"
+    undo: "Laatste ongedaan maken"
+    status: "Status"
+    purge: "Oude gegevens wissen"
+    reload: "Herladen"

@@ -134,7 +134,7 @@ jar afterwards (Core warns while it is still installed).
 
 ## Languages
 
-English, German, Spanish, French, Italian, Brazilian Portuguese, Russian and Simplified Chinese.
+English, German, Spanish, French, Italian, Brazilian Portuguese, Russian, Simplified Chinese, Dutch, Polish, Indonesian, Japanese, Korean, Turkish, Vietnamese and Greek.
 
 ## Build
 

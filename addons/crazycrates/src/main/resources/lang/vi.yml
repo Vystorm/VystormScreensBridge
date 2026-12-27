@@ -1,0 +1,12 @@
+cmd:
+  crazycrates:
+    title: "Rương"
+    desc: "Rương và chìa khóa"
+    switch: "Menu CrazyCrates"
+    crates: "Tất cả rương"
+    keys: "Chìa khóa của tôi"
+    give: "Tặng chìa khóa"
+    open: "Mở rương"
+    set: "Đặt rương tại khối đang nhìn"
+    list: "Danh sách rương"
+    reload: "Tải lại"

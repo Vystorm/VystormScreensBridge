@@ -1,0 +1,16 @@
+cmd:
+  chunky:
+    title: "Chunky"
+    desc: "Tạo trước thế giới"
+    switch: "Menu Chunky"
+    start: "Bắt đầu"
+    pause: "Tạm dừng"
+    continue: "Tiếp tục"
+    progress: "Tiến độ"
+    cancel: "Hủy tất cả"
+    silent: "Chế độ im lặng"
+    reload: "Tải lại"
+    startborder: "Bắt đầu trong biên giới thế giới"
+    selection: "Cài đặt hiện tại"
+    pattern: "Thứ tự chunk"
+    quiet: "Báo cáo mỗi … giây"

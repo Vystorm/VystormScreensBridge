@@ -1,0 +1,16 @@
+cmd:
+  chunky:
+    title: "Chunky"
+    desc: "Wereld vooraf genereren"
+    switch: "Menu voor Chunky"
+    start: "Starten"
+    pause: "Pauzeren"
+    continue: "Doorgaan"
+    progress: "Voortgang"
+    cancel: "Alles annuleren"
+    silent: "Stille modus"
+    reload: "Herladen"
+    startborder: "Starten binnen de wereldgrens"
+    selection: "Huidige instellingen"
+    pattern: "Volgorde van chunks"
+    quiet: "Melding elke … seconden"

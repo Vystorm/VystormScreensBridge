@@ -1,0 +1,16 @@
+cmd:
+  chunky:
+    title: "Chunky"
+    desc: "Buat dunia lebih dulu"
+    switch: "Menu Chunky"
+    start: "Mulai"
+    pause: "Jeda"
+    continue: "Lanjutkan"
+    progress: "Kemajuan"
+    cancel: "Batalkan semua"
+    silent: "Mode senyap"
+    reload: "Muat ulang"
+    startborder: "Mulai di dalam batas dunia"
+    selection: "Pengaturan saat ini"
+    pattern: "Urutan chunk"
+    quiet: "Laporkan setiap … detik"

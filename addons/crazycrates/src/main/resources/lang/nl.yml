@@ -1,0 +1,12 @@
+cmd:
+  crazycrates:
+    title: "Kisten"
+    desc: "Kisten en sleutels"
+    switch: "Menu voor CrazyCrates"
+    crates: "Alle kisten"
+    keys: "Mijn sleutels"
+    give: "Sleutels geven"
+    open: "Een kist openen"
+    set: "Kist plaatsen op bekeken blok"
+    list: "Kistenlijst"
+    reload: "Herladen"

@@ -1,5 +1,9 @@
 # Changelog
 
+## Add-ons 1.1.0 - 2026-12-27 (need Vystorm Core 0.90.0)
+
+- New languages in all 21 add-ons: Dutch, Polish, Indonesian, Japanese, Korean, Turkish, Vietnamese and Greek, 16 languages in total. Players get the language of their Minecraft client automatically or pick one with `/language`.
+
 ## Add-ons 1.0.1 - 2026-12-26 (need Vystorm Core 0.90.0)
 
 - All 21 add-ons now load on Folia (`folia-supported: true`), like Vystorm Core itself. They only register their menus

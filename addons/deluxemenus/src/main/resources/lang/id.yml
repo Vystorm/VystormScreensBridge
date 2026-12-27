@@ -1,0 +1,9 @@
+cmd:
+  deluxemenus:
+    title: "DeluxeMenus"
+    desc: "Buka menu server"
+    switch: "Menu DeluxeMenus"
+    open: "Buka menu"
+    openfor: "Buka menu untuk pemain"
+    list: "Semua menu"
+    reload: "Muat ulang"

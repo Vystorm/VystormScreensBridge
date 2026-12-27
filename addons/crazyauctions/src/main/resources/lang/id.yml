@@ -1,0 +1,12 @@
+cmd:
+  crazyauctions:
+    title: "Rumah lelang"
+    desc: "Jual, tawar, dan lihat lelangmu"
+    switch: "Menu CrazyAuctions"
+    market: "Pasar"
+    sell: "Jual item di tangan"
+    bid: "Lelang item di tangan"
+    expired: "Item kedaluwarsa"
+    listed: "Daftarku"
+    view: "Daftar pemain"
+    reload: "Muat ulang"

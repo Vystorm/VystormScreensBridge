@@ -1,0 +1,14 @@
+cmd:
+  coreprotect:
+    title: "CoreProtect"
+    desc: "Sprawdzaj, wyszukuj i cofaj"
+    switch: "Menu CoreProtect"
+    inspect: "Inspektor"
+    near: "W pobliżu"
+    lookup: "Wyszukaj"
+    rollback: "Cofnij zmiany"
+    restore: "Przywróć"
+    undo: "Cofnij ostatnie"
+    status: "Status"
+    purge: "Usuń stare dane"
+    reload: "Przeładuj"

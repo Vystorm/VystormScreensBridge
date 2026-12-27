@@ -1,0 +1,16 @@
+cmd:
+  chunky:
+    title: "Chunky"
+    desc: "Dünyayı önceden oluştur"
+    switch: "Chunky menüsü"
+    start: "Başlat"
+    pause: "Duraklat"
+    continue: "Devam et"
+    progress: "İlerleme"
+    cancel: "Hepsini iptal et"
+    silent: "Sessiz mod"
+    reload: "Yeniden yükle"
+    startborder: "Dünya sınırı içinde başlat"
+    selection: "Geçerli ayarlar"
+    pattern: "Chunk sırası"
+    quiet: "Her … saniyede bildir"

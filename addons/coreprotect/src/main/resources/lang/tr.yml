@@ -1,0 +1,14 @@
+cmd:
+  coreprotect:
+    title: "CoreProtect"
+    desc: "İncele, ara ve geri al"
+    switch: "CoreProtect menüsü"
+    inspect: "Denetçi"
+    near: "Yakında"
+    lookup: "Ara"
+    rollback: "Geri al"
+    restore: "Geri yükle"
+    undo: "Sonuncuyu geri al"
+    status: "Durum"
+    purge: "Eski verileri sil"
+    reload: "Yeniden yükle"

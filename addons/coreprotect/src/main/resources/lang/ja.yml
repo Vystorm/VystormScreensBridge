@@ -1,0 +1,14 @@
+cmd:
+  coreprotect:
+    title: "CoreProtect"
+    desc: "調査・検索・ロールバック"
+    switch: "CoreProtectメニュー"
+    inspect: "インスペクター"
+    near: "周辺"
+    lookup: "検索"
+    rollback: "ロールバック"
+    restore: "復元"
+    undo: "直前を取り消し"
+    status: "状態"
+    purge: "古いデータを削除"
+    reload: "再読み込み"

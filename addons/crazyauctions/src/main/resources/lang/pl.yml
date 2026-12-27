@@ -1,0 +1,12 @@
+cmd:
+  crazyauctions:
+    title: "Dom aukcyjny"
+    desc: "Sprzedawaj, licytuj i sprawdzaj swoje aukcje"
+    switch: "Menu CrazyAuctions"
+    market: "Rynek"
+    sell: "Sprzedaj przedmiot z ręki"
+    bid: "Licytuj przedmiot z ręki"
+    expired: "Wygasłe przedmioty"
+    listed: "Moje oferty"
+    view: "Oferty gracza"
+    reload: "Przeładuj"

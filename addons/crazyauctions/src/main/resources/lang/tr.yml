@@ -1,0 +1,12 @@
+cmd:
+  crazyauctions:
+    title: "Müzayede evi"
+    desc: "Sat, teklif ver ve müzayedelerini gör"
+    switch: "CrazyAuctions menüsü"
+    market: "Pazar"
+    sell: "Eldeki eşyayı sat"
+    bid: "Eldeki eşyayı müzayedeye çıkar"
+    expired: "Süresi dolan eşyalar"
+    listed: "İlanlarım"
+    view: "Bir oyuncunun ilanları"
+    reload: "Yeniden yükle"

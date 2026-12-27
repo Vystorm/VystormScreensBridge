@@ -1,0 +1,9 @@
+cmd:
+  deluxemenus:
+    title: "DeluxeMenus"
+    desc: "Sunucunun menülerini aç"
+    switch: "DeluxeMenus menüsü"
+    open: "Menü aç"
+    openfor: "Bir oyuncu için menü aç"
+    list: "Tüm menüler"
+    reload: "Yeniden yükle"

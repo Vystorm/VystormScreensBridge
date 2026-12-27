@@ -1,0 +1,12 @@
+cmd:
+  crazycrates:
+    title: "Peti"
+    desc: "Peti dan kunci"
+    switch: "Menu CrazyCrates"
+    crates: "Semua peti"
+    keys: "Kunciku"
+    give: "Beri kunci"
+    open: "Buka peti"
+    set: "Taruh peti di blok yang dilihat"
+    list: "Daftar peti"
+    reload: "Muat ulang"

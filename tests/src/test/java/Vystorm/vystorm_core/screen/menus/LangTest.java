@@ -16,10 +16,10 @@ import org.junit.jupiter.api.Test;
 
 /**
  * The texts a command menu shows: the add-on's own {@code cmd.<key>.*} (its lang files) and the shared framework
- * texts from Vystorm Core ({@code menu-addons.*} in Core's bundle). Same keys and placeholders in all seven languages.
+ * texts from Vystorm Core ({@code menu-addons.*} in Core's bundle). Same keys and placeholders in all languages.
  */
 class LangTest {
-    static final List<String> LANGUAGES = List.of("en", "de", "fr", "es", "it", "pt_br", "ru", "zh_cn");
+    static final List<String> LANGUAGES = List.of("en", "de", "fr", "es", "it", "pt_br", "ru", "zh_cn", "nl", "pl", "id", "ja", "ko", "tr", "vi", "el");
     private static final Pattern PLACEHOLDER = Pattern.compile("\\{[a-z_-]+}");
 
     /** Core's shared texts plus every command add-on's menu texts, as one file (keys as the menus look them up). */

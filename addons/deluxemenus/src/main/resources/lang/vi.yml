@@ -1,0 +1,9 @@
+cmd:
+  deluxemenus:
+    title: "DeluxeMenus"
+    desc: "Mở menu của máy chủ"
+    switch: "Menu DeluxeMenus"
+    open: "Mở menu"
+    openfor: "Mở menu cho người chơi"
+    list: "Tất cả menu"
+    reload: "Tải lại"

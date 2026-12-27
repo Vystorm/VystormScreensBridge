@@ -1,0 +1,12 @@
+cmd:
+  crazycrates:
+    title: "상자"
+    desc: "상자와 열쇠"
+    switch: "CrazyCrates 메뉴"
+    crates: "모든 상자"
+    keys: "내 열쇠"
+    give: "열쇠 주기"
+    open: "상자 열기"
+    set: "보는 블록에 상자 설치"
+    list: "상자 목록"
+    reload: "새로고침"

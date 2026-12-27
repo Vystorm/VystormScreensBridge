@@ -1,0 +1,9 @@
+cmd:
+  deluxemenus:
+    title: "DeluxeMenus"
+    desc: "Άνοιγμα των μενού του διακομιστή"
+    switch: "Μενού DeluxeMenus"
+    open: "Άνοιγμα μενού"
+    openfor: "Άνοιγμα μενού για παίκτη"
+    list: "Όλα τα μενού"
+    reload: "Επαναφόρτωση"

@@ -1,0 +1,12 @@
+cmd:
+  crazyauctions:
+    title: "オークションハウス"
+    desc: "出品・入札・出品一覧"
+    switch: "CrazyAuctionsメニュー"
+    market: "マーケット"
+    sell: "手持ちのアイテムを売る"
+    bid: "手持ちのアイテムを競売"
+    expired: "期限切れアイテム"
+    listed: "自分の出品"
+    view: "プレイヤーの出品"
+    reload: "再読み込み"

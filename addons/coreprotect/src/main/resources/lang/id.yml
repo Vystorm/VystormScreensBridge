@@ -1,0 +1,14 @@
+cmd:
+  coreprotect:
+    title: "CoreProtect"
+    desc: "Periksa, cari, dan kembalikan"
+    switch: "Menu CoreProtect"
+    inspect: "Inspektur"
+    near: "Di sekitar"
+    lookup: "Cari"
+    rollback: "Kembalikan"
+    restore: "Pulihkan"
+    undo: "Urungkan terakhir"
+    status: "Status"
+    purge: "Hapus data lama"
+    reload: "Muat ulang"
